@@ -69,8 +69,8 @@ Le projet comprend :
 
 ## 🧰 Technologies principales
 
-- **Front :** TypeScript, React / Next.js  
+- **Front :** TypeScript, Node.js, Express 
 - **Back :** Python, FastAPI  
 - **IA :** Q-Learning, Reinforcement Learning  
 - **Environnement :** Docker, GitHub, GitHub Actions  
-- **Outils :** VS Code, PyCharm, npm, pytest, coverage  
+- **Outils :** VS Code
